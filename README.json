@@ -19,7 +19,7 @@
             "open_issues": 100,
             "owner": "bazelbuild",
             "repo": "starlark",
-            "stars": 3143,
+            "stars": 3144,
             "topics": []
           },
           "first_seen": "2026-08-28T12:09:32.971Z"
@@ -41,11 +41,11 @@
                 "id": 20773773,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T18:16:37Z",
-                "open_issues": 2170,
+                "last_commit": "2026-11-28T20:05:08Z",
+                "open_issues": 2177,
                 "owner": "bazelbuild",
                 "repo": "bazel",
-                "stars": 26154,
+                "stars": 26152,
                 "topics": [
                   "bazel",
                   "build",
@@ -75,7 +75,7 @@
                 "open_issues": 87,
                 "owner": "google",
                 "repo": "starlark-go",
-                "stars": 2800,
+                "stars": 2802,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:09:32.971Z"
@@ -92,7 +92,7 @@
                 "id": 319383495,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T20:34:09Z",
+                "last_commit": "2026-11-28T16:50:21Z",
                 "open_issues": 54,
                 "owner": "meta",
                 "repo": "starlark-rust",
@@ -228,7 +228,7 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T15:00:04Z",
-            "open_issues": 118,
+            "open_issues": 119,
             "owner": "bazel-contrib",
             "repo": "buildtools",
             "stars": 1203,
@@ -505,11 +505,11 @@
             "id": 20773773,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:16:37Z",
-            "open_issues": 2170,
+            "last_commit": "2026-11-28T20:05:08Z",
+            "open_issues": 2177,
             "owner": "bazelbuild",
             "repo": "bazel",
-            "stars": 26154,
+            "stars": 26152,
             "topics": [
               "bazel",
               "build",
@@ -539,7 +539,7 @@
             "open_issues": 83,
             "owner": "go-delve",
             "repo": "delve",
-            "stars": 24991,
+            "stars": 24989,
             "topics": [
               "debugger",
               "go",
@@ -657,7 +657,7 @@
             "open_issues": 0,
             "owner": "openrundev",
             "repo": "openrun",
-            "stars": 1007,
+            "stars": 1008,
             "topics": [
               "appserver",
               "containers",
@@ -716,11 +716,11 @@
             "id": 459365817,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T06:50:44Z",
-            "open_issues": 62,
+            "last_commit": "2026-11-29T02:50:36Z",
+            "open_issues": 63,
             "owner": "spellshift",
             "repo": "realm",
-            "stars": 648,
+            "stars": 649,
             "topics": [
               "agent",
               "bot",
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:22:49.642Z",
+    "last_updated": "2026-11-29T07:55:06.522Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome things related to the Starlark language",
