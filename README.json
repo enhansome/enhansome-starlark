@@ -19,7 +19,7 @@
             "open_issues": 100,
             "owner": "bazelbuild",
             "repo": "starlark",
-            "stars": 3144,
+            "stars": 3146,
             "topics": []
           },
           "first_seen": "2026-08-28T12:09:32.971Z"
@@ -41,11 +41,11 @@
                 "id": 20773773,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T20:05:08Z",
-                "open_issues": 2177,
+                "last_commit": "2026-11-30T08:20:26Z",
+                "open_issues": 2168,
                 "owner": "bazelbuild",
                 "repo": "bazel",
-                "stars": 26152,
+                "stars": 26159,
                 "topics": [
                   "bazel",
                   "build",
@@ -75,7 +75,7 @@
                 "open_issues": 87,
                 "owner": "google",
                 "repo": "starlark-go",
-                "stars": 2802,
+                "stars": 2805,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:09:32.971Z"
@@ -92,11 +92,11 @@
                 "id": 319383495,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T16:50:21Z",
+                "last_commit": "2026-11-30T06:02:43Z",
                 "open_issues": 54,
                 "owner": "meta",
                 "repo": "starlark-rust",
-                "stars": 1065,
+                "stars": 1066,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:09:32.971Z"
@@ -231,7 +231,7 @@
             "open_issues": 119,
             "owner": "bazel-contrib",
             "repo": "buildtools",
-            "stars": 1203,
+            "stars": 1204,
             "topics": [
               "bazel",
               "build-tool",
@@ -505,11 +505,11 @@
             "id": 20773773,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T20:05:08Z",
-            "open_issues": 2177,
+            "last_commit": "2026-11-30T08:20:26Z",
+            "open_issues": 2168,
             "owner": "bazelbuild",
             "repo": "bazel",
-            "stars": 26152,
+            "stars": 26159,
             "topics": [
               "bazel",
               "build",
@@ -539,7 +539,7 @@
             "open_issues": 83,
             "owner": "go-delve",
             "repo": "delve",
-            "stars": 24989,
+            "stars": 24990,
             "topics": [
               "debugger",
               "go",
@@ -585,7 +585,7 @@
             "open_issues": 140,
             "owner": "tensorchord",
             "repo": "envd",
-            "stars": 2253,
+            "stars": 2254,
             "topics": [
               "agent",
               "buildkit",
@@ -714,9 +714,9 @@
             "description": "Realm is a cross platform Red Team engagement platform with a focus on automation and reliability.",
             "homepage": "https://docs.realm.pub/",
             "id": 459365817,
-            "language": "Rust",
+            "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T02:50:36Z",
+            "last_commit": "2026-11-30T03:12:26Z",
             "open_issues": 63,
             "owner": "spellshift",
             "repo": "realm",
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:55:06.522Z",
+    "last_updated": "2026-11-30T08:56:45.861Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome things related to the Starlark language",
