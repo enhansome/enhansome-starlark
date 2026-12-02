@@ -9,11 +9,11 @@ Starlark is a simple, Python-like language designed to be embedded in another ap
 * [The language specification](https://github.com/bazelbuild/starlark/blob/master/spec.md) ⭐ 3,147 | 🐛 100 | 🌐 Python | 📅 2026-02-06
 
 * There are 5 known implementations of the Starlark language:
-  * [starlark/java](https://github.com/bazelbuild/bazel/tree/master/src/main/java/net/starlark/java) ⭐ 26,162 | 🐛 2,163 | 🌐 Java | 📅 2026-12-01 - an implementation in Java
+  * [starlark/java](https://github.com/bazelbuild/bazel/tree/master/src/main/java/net/starlark/java) ⭐ 26,164 | 🐛 2,183 | 🌐 Java | 📅 2026-12-02 - an implementation in Java
     built for Bazel, that may not be suitable for use in other applications.
-  * [starlark-go](https://github.com/google/starlark-go/) ⭐ 2,805 | 🐛 85 | 🌐 Go | 📅 2026-11-30 - an implementation in Go.
-  * [starlark-rust](https://github.com/facebookexperimental/starlark-rust) ⭐ 1,066 | 🐛 54 | 🌐 Rust | 📅 2026-11-30 - an implementation in Rust.
-  * [starlark-python](https://github.com/dbohdan/starlark-python) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-06-11 - an implementation in Python originally ported from Java by AI.
+  * [starlark-go](https://github.com/google/starlark-go/) ⭐ 2,806 | 🐛 85 | 🌐 Go | 📅 2026-11-30 - an implementation in Go.
+  * [starlark-rust](https://github.com/facebookexperimental/starlark-rust) ⭐ 1,066 | 🐛 57 | 🌐 Rust | 📅 2026-12-02 - an implementation in Rust.
+  * [starlark-python](https://github.com/dbohdan/starlark-python) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-06-11 - an implementation in Python originally ported from Java by AI.
   * [starlark-cpp](https://github.com/lgalfaso/starlark-cpp) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2026-11-21 - an implementation in C++
 
 * Bindings:
@@ -54,7 +54,7 @@ Libraries that can be useful for the applications that embed Starlark:
 * [Starlib](https://github.com/qri-io/starlib) ⭐ 143 | 🐛 39 | 🌐 Go | 📅 2023-12-04 - Qri's standard library for
   Starlark in Go that includes packages for regular expressions, reading XLSX
   documents, parsing ZIP archive, and other functionality.
-* [Starlet](https://github.com/1set/starlet) ⭐ 51 | 🐛 2 | 🌐 Go | 📅 2026-11-17 - a Go wrapper for the [Starlark in Go](https://github.com/google/starlark-go) ⭐ 2,805 | 🐛 85 | 🌐 Go | 📅 2026-11-30 that
+* [Starlet](https://github.com/1set/starlet) ⭐ 51 | 🐛 2 | 🌐 Go | 📅 2026-11-17 - a Go wrapper for the [Starlark in Go](https://github.com/google/starlark-go) ⭐ 2,806 | 🐛 85 | 🌐 Go | 📅 2026-11-30 that
   simplifies script execution, provides data conversion, and offers useful Starlark libraries and extensions.
 * [starlark-go-nethttp](https://github.com/pcj/starlark-go-nethttp) ⭐ 18 | 🐛 0 | 🌐 Go | 📅 2020-09-27 - a wrapper
   around a minimal subset of `net/http package` for use within starlark-go.
@@ -82,14 +82,14 @@ Otherwise, consider using a Python mode.
 
 List of projects that use Starlark.
 
-* [Bazel](https://github.com/bazelbuild/bazel) ⭐ 26,162 | 🐛 2,163 | 🌐 Java | 📅 2026-12-01 - a fast, scalable,
+* [Bazel](https://github.com/bazelbuild/bazel) ⭐ 26,164 | 🐛 2,183 | 🌐 Java | 📅 2026-12-02 - a fast, scalable,
   multi-language and extensible build system. Starlark has been designed for
   Bazel.
-* [Delve](https://github.com/go-delve/delve) ⭐ 24,989 | 🐛 83 | 🌐 Go | 📅 2026-11-30 - a debugger for the Go
+* [Delve](https://github.com/go-delve/delve) ⭐ 24,989 | 🐛 81 | 🌐 Go | 📅 2026-12-02 - a debugger for the Go
   programming language, aiming to provide a simple, full featured debugging
-  tool for Go. [Delve uses Starlark](https://github.com/go-delve/delve/blob/master/Documentation/cli/starlark.md) ⭐ 24,989 | 🐛 83 | 🌐 Go | 📅 2026-11-30
+  tool for Go. [Delve uses Starlark](https://github.com/go-delve/delve/blob/master/Documentation/cli/starlark.md) ⭐ 24,989 | 🐛 81 | 🌐 Go | 📅 2026-12-02
   as a a scripting language.
-* [Copybara](https://github.com/google/copybara) ⭐ 3,954 | 🐛 112 | 🌐 Java | 📅 2026-11-30 - a tool for transforming and
+* [Copybara](https://github.com/google/copybara) ⭐ 3,956 | 🐛 112 | 🌐 Java | 📅 2026-12-02 - a tool for transforming and
   moving code between repositories. It embeds Starlark to configure the workflow.
 * [envd](https://github.com/tensorchord/envd) ⭐ 2,252 | 🐛 141 | 🌐 Go | 📅 2026-12-01 - a CLI to build the docker images
   for machine learning development and production environments.
@@ -100,17 +100,17 @@ List of projects that use Starlark.
 * [OpenRun](https://github.com/openrundev/openrun) ⭐ 1,008 | 🐛 0 | 🌐 Go | 📅 2026-11-30 - web app development and deployment
   platform for internal tools. It allows declarative deployment of applications built
   in any language/framework.
-* [Pixlet](https://github.com/tidbyt/pixlet) ⭐ 848 | 🐛 77 | 🌐 Go | 📅 2026-12-01 - a runtime and UX toolkit for generating animations for small LED displays, such as [Tidbyt](https://tidbyt.com/). Starlark is used to write applets whose outputs are WebP animations.
-* [realm](https://github.com/spellshift/realm) ⭐ 650 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-01 - an Adversary Emulation Framework
+* [Pixlet](https://github.com/tidbyt/pixlet) ⭐ 848 | 🐛 77 | 🌐 Go | 📅 2026-12-02 - a runtime and UX toolkit for generating animations for small LED displays, such as [Tidbyt](https://tidbyt.com/). Starlark is used to write applets whose outputs are WebP animations.
+* [realm](https://github.com/spellshift/realm) ⭐ 651 | 🐛 66 | 🌐 TypeScript | 📅 2026-12-02 - an Adversary Emulation Framework
   with a focus on scalability, reliability, and automation. It is highly performant and is
   designed for engagements of any size. See
   [how they use Starlark](https://docs.realm.pub/user-guide/eldritch).
-* [Kurtosis](https://github.com/kurtosis-tech/kurtosis) ⭐ 560 | 🐛 290 | 🌐 Go | 📅 2026-11-19 - a developer tool
+* [Kurtosis](https://github.com/kurtosis-tech/kurtosis) ⭐ 560 | 🐛 291 | 🌐 Go | 📅 2026-12-02 - a developer tool
   for engineers to package and run environments of containerized services for
   development, testing, and production. Starlark is used as the DSL for
   defining those environments in a deterministic, portable, and readable way,
   without compromising usability for complex cases.
-* [Remarshal](https://github.com/remarshal-project/remarshal) ⭐ 554 | 🐛 5 | 🌐 Python | 📅 2026-08-01 - a data format converter
+* [Remarshal](https://github.com/remarshal-project/remarshal) ⭐ 555 | 🐛 5 | 🌐 Python | 📅 2026-08-01 - a data format converter
   for CBOR, JSON, MessagePack, TOML, and YAML 1.1 & 1.2. Supports transformations written
   in Starlark.
 * [Isopod](https://github.com/cruise-automation/isopod) ⭐ 484 | 🐛 20 | 🌐 Go | 📅 2023-11-17 - created by Cruise
@@ -162,4 +162,4 @@ List of projects that use Starlark.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
